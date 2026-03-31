@@ -1,5 +1,6 @@
 .header {
   background: var(--header-color);
+  padding: 0.5em 0;
 }
 
 .header__force-right {

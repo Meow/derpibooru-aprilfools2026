@@ -1,6 +1,6 @@
 .block#imagespns
   .spnstxt
-    ' Interested in advertising on Derpibooru?
+    ' Interested in advertising on DB Entertainment?
     => link "Click here", to: "/pages/advertising"
     ' for information!
 
@@ -9,6 +9,6 @@
 
   p
     strong
-      ' Help fund the $15 daily operational cost of Derpibooru -
+      ' Help fund the $15 daily operational cost of DB Entertainment -
       = link "support us financially", to: "/pages/donations"
       ' !

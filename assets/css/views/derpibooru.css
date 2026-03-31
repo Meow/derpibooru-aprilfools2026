@@ -1,5 +1,5 @@
 /*
- * This file contains Derpibooru-specific branding changes
+ * This file contains DB Entertainment-specific branding changes
  * You probably do not want to copy it in your fork.
  *
  * This will all be unnecessary in the debranding update anyway,
@@ -7,12 +7,12 @@
  */
 
 :root {
-  --logo-color: #73d6ed;
+  --logo-color: #0078d4;
 }
 
 i.favicon-home {
   position: relative;
-  top: 2px;
+  top: 8px;
   background-image: unset !important;
   background-color: var(--logo-color);
   -webkit-mask-image: url("/favicon.svg");

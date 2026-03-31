@@ -41,7 +41,10 @@
 }
 
 .block__header {
-  font-size: 14px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   line-height: var(--block-header-height);
   background: var(--block-header-color);
   color: var(--foreground-color);
@@ -49,7 +52,10 @@
 
 /* FIXME This whole area has problems with structure, things are too coupled */
 .block__header--sub {
-  font-size: 14px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   background: var(--block-header-color);
   color: var(--foreground-color);
   line-height: var(--block-header-sub-height);
@@ -64,7 +70,10 @@
 }
 
 .block__header--single-item {
-  font-size: 14px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   line-height: var(--block-header-height);
   background: var(--block-header-color);
   color: var(--foreground-color);
@@ -74,7 +83,10 @@
 }
 
 .block__header__title {
-  font-size: 14px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   margin: 0;
   padding: 0 calc(var(--header-spacing) * 0.5) 0 var(--header-spacing);
 }

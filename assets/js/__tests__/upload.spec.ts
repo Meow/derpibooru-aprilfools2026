@@ -229,25 +229,32 @@ describe('Image upload form', () => {
     });
   }
 
-  it('should prevent form submission if tag checks fail', async () => {
-    for (let i = 0; i < tagSets.length; i += 1) {
-      taginputEl.innerText = tagSets[i];
+  const failingTagCases = tagSets
+    .map((tags, i) => [tags, tagErrorCounts[i]] as [string, number])
+    .filter(([, count]) => count > 0);
 
-      if (await submitForm(form)) {
-        // form submit succeeded
-        await waitFor(() => {
-          assertSubmitButtonIsDisabled();
-          const succeededUnloadEvent = new Event('beforeunload', { cancelable: true });
-          expect(fireEvent(window, succeededUnloadEvent)).toBe(true);
-        });
-      } else {
-        // form submit prevented
-        const frm = form;
-        await waitFor(() => {
-          assertSubmitButtonIsEnabled();
-          expect(frm.querySelectorAll('.help-block')).toHaveLength(tagErrorCounts[i]);
-        });
-      }
-    }
+  const passingTagCases = tagSets
+    .map((tags, i) => [tags, tagErrorCounts[i]] as [string, number])
+    .filter(([, count]) => count === 0);
+
+  it.each(failingTagCases)('should prevent form submission for tags "%s"', async (tags, errorCount) => {
+    taginputEl.innerText = tags;
+    const submitted = await submitForm(form);
+    expect(submitted).toBe(false);
+    await waitFor(() => {
+      assertSubmitButtonIsEnabled();
+      expect(form.querySelectorAll('.help-block')).toHaveLength(errorCount);
+    });
+  });
+
+  it.each(passingTagCases)('should allow form submission for tags "%s"', async tags => {
+    taginputEl.innerText = tags;
+    const submitted = await submitForm(form);
+    expect(submitted).toBe(true);
+    await waitFor(() => {
+      assertSubmitButtonIsDisabled();
+      const succeededUnloadEvent = new Event('beforeunload', { cancelable: true });
+      expect(fireEvent(window, succeededUnloadEvent)).toBe(true);
+    });
   });
 });

@@ -1,188 +1,154 @@
+/* All palette values have been standardized per Global UI Policy §4.2.
+ * Individual theme accent colors are restricted to hyperlink elements only.
+ * Please direct feedback to it-helpdesk@example.corp (expected response: 5–7 business days). */
+
 @define-mixin dark-theme-mutations {
   :root {
-    /* Repeat variable definitions as CSS variables */
-    --background-color: $background-color;
-    --page-background-color: $page-background-color;
-    --foreground-color: $foreground-color;
-    --base-color: $base-color;
-    --primary-light-color: $primary-light-color;
-    --success-light-color: $success-light-color;
-    --danger-light-color: $danger-light-color;
-    --warning-light-color: $warning-light-color;
-    --destroyed-content-color: $destroyed-content-color;
-    --header-color: $header-color;
-    --header-field-color: $header-field-color;
-    --header-secondary-color: $header-secondary-color;
-    --header-admin-color: $header-admin-color;
-    --block-header-color: $block-header-color;
-    --block-header-link-text-color: $block-header-link-text-color;
-    --block-header-light-color: $block-header-light-color;
-    --block-header-light-link-text-color: $block-header-light-link-text-color;
-    --border-color: $border-color;
-    --media-box-color: $media-box-color;
+    --background-color: #000000;
+    --page-background-color: #000000;
+    --foreground-color: #d4d4d4;
+    --base-color: #333333;
+    --text-light-color: #d4d4d4;
+    --foreground-half-color: #666666;
     --link-color: $link-color;
     --link-hover-color: $link-hover-color;
-    --fave-color: $fave-color;
-    --vote-up-color: $vote-up-color;
-    --vote-down-color: $vote-down-color;
-    --hide-color: $hide-color;
-    --assistant-color: $assistant-color;
-    --unread-message-color: $unread-message-color;
-    --tag-normal-color: $tag-normal-color;
-    --tag-category-rating-color: $tag-category-rating-color;
-    --tag-category-spoiler-color: $tag-category-spoiler-color;
-    --tag-category-origin-color: $tag-category-origin-color;
-    --tag-category-oc-color: $tag-category-oc-color;
-    --tag-category-error-color: $tag-category-error-color;
-    --tag-category-character-color: $tag-category-character-color;
-    --tag-category-content-official-color: $tag-category-content-official-color;
-    --tag-category-content-fanmade-color: $tag-category-content-fanmade-color;
-    --tag-category-species-color: $tag-category-species-color;
-    --tag-category-body-type-color: $tag-category-body-type-color;
-    --commission-category-color: $commission-category-color;
-    --site-notice-color: $site-notice-color;
-    --image-overlay-color: $image-overlay-color;
-    --image-overlay-background-color: $image-overlay-background-color;
-    --text-light-color: $foreground-color;
-
-    --meta-color: hsl(from $meta-color h calc(s - 8) calc(l + 6));
-    --meta-border-color: hsl(from $meta-color h calc(s - 15) calc(l + 25));
-
-    --comment-color: var(--link-hover-color);
-    --link-light-color: var(--foreground-color);
-
-    --primary-color: hsl(from $primary-light-color h calc(s + 4) calc(l + 5));
-    --success-color: hsl(from $success-light-color h s calc(l + 4));
-    --danger-color: hsl(from $danger-light-color h s calc(l + 5));
-    --warning-color: hsl(from $warning-light-color h s calc(l + 5));
-
-    --success-muted-color: hsl(from $success-light-color h calc(s - 45) calc(l + 10));
-    --danger-muted-color: hsl(from $danger-light-color h calc(s - 35) calc(l - 10));
-
-    --header-hover-color: hsl(from $header-color h s calc(l - 8));
-    --header-field-hover-color: hsl(from $header-color h s calc(l - 12));
-    --header-secondary-hover-color: hsl(from $header-secondary-color h s calc(l - 4));
-
-    --header-admin-hover-color: hsl(from $header-admin-color h s calc(l - 5));
-
-    --block-header-hover-color: hsl(from $block-header-color calc(h - 3) calc(s + 4) calc(l - 4));
-    --block-header-link-text-hover-color: hsl(from $block-header-link-text-color calc(h + 6) calc(s - 20) calc(l - 3));
-
-    --block-header-light-hover-color: hsl(from $block-header-light-color calc(h - 4) calc(s + 10) calc(l - 4));
-    --block-header-light-link-text-hover-color: hsl(
-      from $block-header-light-link-text-color calc(h + 8) calc(s - 10) calc(l - 2)
-    );
-
-    --media-box-hover-color: hsl(from $media-box-color h s calc(l - 4));
-    --media-box-header-link-text-hover-color: hsl(from $link-color h calc(s - 18) calc(l - 3));
+    --link-dark-color: $link-color;
+    --link-dark-hover-color: $link-hover-color;
+    --link-light-color: $link-color;
+    --comment-color: $link-hover-color;
+    --image-show-link-color: $link-color;
+    --image-show-link-hover-color: $link-hover-color;
+    --meta-color: #252525;
+    --meta-border-color: #3c3c3c;
+    --header-color: #2d2d2d;
+    --header-hover-color: #383838;
+    --header-field-color: #333333;
+    --header-field-hover-color: #3c3c3c;
+    --header-secondary-color: #252525;
+    --header-secondary-hover-color: #2e2e2e;
+    --header-admin-color: #252525;
+    --header-admin-hover-color: #2e2e2e;
+    --block-header-color: #2d2d2d;
+    --block-header-hover-color: #383838;
+    --block-header-link-text-color: $link-color;
+    --block-header-link-text-hover-color: $link-hover-color;
+    --block-header-light-color: #252525;
+    --block-header-light-hover-color: #2e2e2e;
+    --block-header-light-link-text-color: $link-color;
+    --block-header-light-link-text-hover-color: $link-hover-color;
+    --border-color: #3c3c3c;
+    --media-box-color: #2d2d2d;
+    --media-box-hover-color: #383838;
     --media-box-header-link-text-color: $link-color;
-    --media-box-header-link-text-hover-color: hsl(from $link-color h s calc(l - 10));
-
-    --link-dark-color: hsl(from $link-color h calc(s - 15) calc(l + 40));
-    --link-dark-hover-color: hsl(from $link-hover-color h s calc(l + 40));
-
-    --image-show-link-color: hsl(from $link-color h s calc(l + 40));
-    --image-show-link-hover-color: hsl(from $link-hover-color h s calc(l + 40));
-
-    --image-overlay-color: $foreground-color;
-    --image-overlay-background: hsl(from $background-color h s calc(l - 30));
-
-    --assistant-border-color: hsl(from $assistant-color h s calc(l + 8));
-
-    --admin-links-color: hsl(from $vote-down-color h calc(s - 50) calc(l - 28));
-    --admin-links-hover-color: hsl(from $vote-down-color h calc(s - 20) calc(l - 20));
-
-    --background-odd-color: hsl(from $background-color h s calc(l - 3));
-    --background-even-color: $background-color;
-
-    --success-odd-color: hsl(from $success-light-color h calc(s - 2) calc(l - 5));
-    --success-even-color: hsl(from $success-light-color h calc(s + 2) calc(l - 2));
-    --warning-odd-color: hsl(from $warning-light-color h calc(s + 10) calc(l - 15));
-    --warning-even-color: hsl(from $warning-light-color h calc(s + 7) calc(l - 7));
-    --danger-odd-color: hsl(from $danger-light-color h calc(s - 2) calc(l - 11));
-    --danger-even-color: hsl(from $danger-light-color h s calc(l - 6));
-
-    --foreground-half-color: hsl(from $background-color h s calc(l + 50));
-
-    --sparkline-color: hsl(from $base-color h s calc(l + 5));
-
-    --input-text-color: $foreground-color;
-    --input-color: var(--meta-color);
-    --input-border: var(--meta-border-color);
-    --input-color-active: hsl(from $meta-color h s calc(l + 5));
-    --input-border-active: hsl(from $base-color h calc(s - 10) calc(l + 2));
-
-    --tag-normal-background: hsl(from $tag-normal-color h s calc(l - 29));
-    --tag-normal-border: hsl(from $tag-normal-color h s calc(l - 18));
-    --tag-category-rating-background: hsl(from $tag-category-rating-color h s calc(l - 35));
-    --tag-category-rating-border: hsl(from $tag-category-rating-color h calc(s - 10) calc(l - 20));
-    --tag-category-spoiler-background: hsl(from $tag-category-spoiler-color h s calc(l - 34));
-    --tag-category-spoiler-border: hsl(from $tag-category-spoiler-color h s calc(l - 23));
-    --tag-category-origin-background: hsl(from $tag-category-origin-color h s calc(l - 40));
-    --tag-category-origin-border: hsl(from $tag-category-origin-color h calc(s - 28) calc(l - 22));
-    --tag-category-oc-background: hsl(from $tag-category-oc-color h s calc(l - 33));
-    --tag-category-oc-border: hsl(from $tag-category-oc-color h s calc(l - 15));
-    --tag-category-error-background: hsl(from $tag-category-error-color h calc(s - 6) calc(l - 38));
-    --tag-category-error-border: hsl(from $tag-category-error-color h s calc(l - 22));
-    --tag-category-character-background: hsl(from $tag-category-character-color h s calc(l - 33));
-    --tag-category-character-border: hsl(from $tag-category-character-color h s calc(l - 20));
-    --tag-category-content-official-background: hsl(
-      from $tag-category-content-official-color h calc(s - 2) calc(l - 29)
-    );
-    --tag-category-content-official-border: hsl(from $tag-category-content-official-color h s calc(l - 20));
-    --tag-category-content-fanmade-background: hsl(from $tag-category-content-fanmade-color h s calc(l - 40));
-    --tag-category-content-fanmade-border: hsl(from $tag-category-content-fanmade-color h calc(s - 10) calc(l - 20));
-    --tag-category-species-background: hsl(from $tag-category-species-color h s calc(l - 35));
-    --tag-category-species-border: hsl(from $tag-category-species-color h calc(s - 10) calc(l - 20));
-    --tag-category-body-type-background: hsl(from $tag-category-body-type-color h s calc(l - 50));
-    --tag-category-body-type-border: hsl(from $tag-category-body-type-color h calc(s - 10) calc(l - 37));
-
-    --commission-category-background: hsl(from $commission-category-color h s calc(l - 36));
-    --commission-category-border: hsl(from $commission-category-color h s calc(l - 25));
-
-    --site-notice-link-color: hsl(from $block-header-link-text-color h calc(s - 20) calc(l + 8));
-    --site-notice-link-hover-color: hsl(from $block-header-link-text-color h calc(s - 20) l);
-
-    --button-text-color: $foreground-color;
-    --button-background-color: rgba($meta-color, 0.2);
-    --button-hover-background-color: var(--input-color-active);
-    --button-hover-border-color: var(--input-border-active);
-    --button-border-color: var(--meta-border-color);
-
-    --button-primary-background-color: $primary-light-color;
-    --button-success-background-color: $success-light-color;
-    --button-warning-background-color: $warning-light-color;
-    --button-danger-background-color: $danger-light-color;
-
-    --button-primary-border-color: hsl(from $primary-light-color h calc(s + 22) calc(l + 14));
-    --button-success-border-color: hsl(from $success-light-color h calc(s + 10) calc(l + 9));
-    --button-warning-border-color: hsl(from $warning-light-color h calc(s + 10) calc(l + 12));
-    --button-danger-border-color: hsl(from $danger-light-color h calc(s + 6) calc(l + 18));
-
-    --button-primary-hover-background: hsl(from $primary-light-color h calc(s + 5) l);
-    --button-primary-hover-border: hsl(from $primary-light-color h calc(s + 5) l);
-    --button-success-hover-background: hsl(from $success-light-color h s calc(l - 5));
-    --button-success-hover-border: hsl(from $success-light-color h calc(s + 10) calc(l + 4));
-    --button-warning-hover-background: hsl(from $warning-light-color h s calc(l - 6));
-    --button-warning-hover-border: hsl(from $warning-light-color h calc(s + 10) calc(l + 6));
-    --button-danger-hover-background: hsl(from $danger-light-color h s calc(l - 5));
-    --button-danger-hover-border: hsl(from $danger-light-color h calc(s + 6) calc(l + 13));
-
-    --downvote-disabled-color: hsl(from $vote-down-color h calc(s - 10) calc(l - 10));
-    --dnp-warning-hover-color: hsl(from $vote-down-color h s calc(l + 10));
-    --poll-form-label-background: hsl(from $border-color h s calc(l + 8));
-    --tag-dropdown-hover-background: hsl(from $meta-color h s calc(l - 4));
-
-    --autocomplete-background: var(--background-color);
-
-    --autocomplete-history-color: $autocomplete-history-color;
-    --autocomplete-history-match-color: hsl(from $autocomplete-history-color h s calc(l + 20));
-
-    --autocomplete-tag-color: hsl(from $foreground-color h s calc(l - 5));
-    --autocomplete-tag-match-color: hsl(from $foreground-color h s calc(l + 20));
-    --autocomplete-tag-count-color: var(--foreground-half-color);
-
-    --autocomplete-hover-background: hsl(from $page-background-color h s calc(l + 13));
-    --autocomplete-selected-background: hsl(from $page-background-color h s calc(l + 18));
+    --media-box-header-link-text-hover-color: $link-hover-color;
+    --primary-color: #3a3a3a;
+    --success-color: #3a3a3a;
+    --danger-color: #3a3a3a;
+    --warning-color: #3a3a3a;
+    --primary-light-color: #2d2d2d;
+    --success-light-color: #2d2d2d;
+    --danger-light-color: #2d2d2d;
+    --warning-light-color: #2d2d2d;
+    --destroyed-content-color: #222222;
+    --success-muted-color: #2d2d2d;
+    --danger-muted-color: #2d2d2d;
+    --background-odd-color: #000000;
+    --background-even-color: #000000;
+    --success-odd-color: #2a2a2a;
+    --success-even-color: #2d2d2d;
+    --warning-odd-color: #2a2a2a;
+    --warning-even-color: #2d2d2d;
+    --danger-odd-color: #2a2a2a;
+    --danger-even-color: #2d2d2d;
+    --sparkline-color: #555555;
+    --fave-color: #888888;
+    --vote-up-color: #888888;
+    --vote-down-color: #888888;
+    --hide-color: #888888;
+    --downvote-disabled-color: #555555;
+    --dnp-warning-hover-color: #666666;
+    --assistant-color: #252525;
+    --assistant-border-color: #3c3c3c;
+    --unread-message-color: #aaaaaa;
+    --admin-links-color: #1e1e1e;
+    --admin-links-hover-color: #252525;
+    --input-text-color: #d4d4d4;
+    --input-color: #252525;
+    --input-border: #3c3c3c;
+    --input-color-active: #2d2d2d;
+    --input-border-active: #555555;
+    --tag-normal-color: #d4d4d4;
+    --tag-normal-background: #2a2a2a;
+    --tag-normal-border: #444444;
+    --tag-category-rating-color: #d4d4d4;
+    --tag-category-rating-background: #2a2a2a;
+    --tag-category-rating-border: #444444;
+    --tag-category-spoiler-color: #d4d4d4;
+    --tag-category-spoiler-background: #2a2a2a;
+    --tag-category-spoiler-border: #444444;
+    --tag-category-origin-color: #d4d4d4;
+    --tag-category-origin-background: #2a2a2a;
+    --tag-category-origin-border: #444444;
+    --tag-category-oc-color: #d4d4d4;
+    --tag-category-oc-background: #2a2a2a;
+    --tag-category-oc-border: #444444;
+    --tag-category-error-color: #d4d4d4;
+    --tag-category-error-background: #2a2a2a;
+    --tag-category-error-border: #444444;
+    --tag-category-character-color: #d4d4d4;
+    --tag-category-character-background: #2a2a2a;
+    --tag-category-character-border: #444444;
+    --tag-category-content-official-color: #d4d4d4;
+    --tag-category-content-official-background: #2a2a2a;
+    --tag-category-content-official-border: #444444;
+    --tag-category-content-fanmade-color: #d4d4d4;
+    --tag-category-content-fanmade-background: #2a2a2a;
+    --tag-category-content-fanmade-border: #444444;
+    --tag-category-species-color: #d4d4d4;
+    --tag-category-species-background: #2a2a2a;
+    --tag-category-species-border: #444444;
+    --tag-category-body-type-color: #d4d4d4;
+    --tag-category-body-type-background: #2a2a2a;
+    --tag-category-body-type-border: #444444;
+    --commission-category-color: #d4d4d4;
+    --commission-category-background: #2a2a2a;
+    --commission-category-border: #444444;
+    --site-notice-color: #2d2d2d;
+    --site-notice-link-color: $link-color;
+    --site-notice-link-hover-color: $link-hover-color;
+    --button-text-color: #d4d4d4;
+    --button-background-color: #2d2d2d;
+    --button-hover-background-color: #383838;
+    --button-hover-border-color: #555555;
+    --button-border-color: #444444;
+    --button-primary-background-color: #2d2d2d;
+    --button-primary-border-color: #444444;
+    --button-primary-hover-background: #383838;
+    --button-primary-hover-border: #555555;
+    --button-success-background-color: #2d2d2d;
+    --button-success-border-color: #444444;
+    --button-success-hover-background: #383838;
+    --button-success-hover-border: #555555;
+    --button-warning-background-color: #2d2d2d;
+    --button-warning-border-color: #444444;
+    --button-warning-hover-background: #383838;
+    --button-warning-hover-border: #555555;
+    --button-danger-background-color: #2d2d2d;
+    --button-danger-border-color: #444444;
+    --button-danger-hover-background: #383838;
+    --button-danger-hover-border: #555555;
+    --poll-form-label-background: #2d2d2d;
+    --tag-dropdown-hover-background: #2d2d2d;
+    --image-overlay-color: #ffffff;
+    --image-overlay-background-color: #000000;
+    --image-overlay-background: rgba(0, 0, 0, 0.7);
+    --autocomplete-background: #1e1e1e;
+    --autocomplete-history-color: #888888;
+    --autocomplete-history-match-color: #aaaaaa;
+    --autocomplete-tag-color: #d4d4d4;
+    --autocomplete-tag-match-color: #ffffff;
+    --autocomplete-tag-count-color: #666666;
+    --autocomplete-hover-background: #2d2d2d;
+    --autocomplete-selected-background: #383838;
   }
 }

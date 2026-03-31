@@ -32,6 +32,8 @@ import { hideStaffTools } from './staffhider';
 import { pollOptionCreator } from './poll';
 import { warnAboutPMs } from './pmwarning';
 import { imageSourcesCreator } from './sources';
+import { setupCookieConsent } from './cookie_consent';
+import { setupDonationBanner } from './donation_banner';
 
 const functions = [
   loadBooruData,
@@ -62,6 +64,8 @@ const functions = [
   pollOptionCreator,
   warnAboutPMs,
   imageSourcesCreator,
+  setupCookieConsent,
+  setupDonationBanner,
 ];
 
 whenReady(() => {

@@ -19,3 +19,4 @@ import './when-ready';
 //
 // import '../css/application.css';
 // import '../css/themes/dark-blue.css';
+import './ai_assistant';

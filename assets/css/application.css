@@ -61,3 +61,6 @@
 @import "views/stats";
 @import "views/tag_change";
 @import "views/tags";
+@import "./ai_assistant.css";
+@import "./cookie_consent.css";
+@import "./donation_banner.css";

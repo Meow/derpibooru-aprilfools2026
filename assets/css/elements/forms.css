@@ -20,7 +20,7 @@ form p {
   padding: 6px;
   border: 1px solid var(--input-border);
   font-size: 14px;
-  font-family: var(--font-family-monospace);
+  font-family: var(--font-family-base);
   color: var(--input-text-color);
   background: var(--input-color);
   max-width: 100%; /* prevent resizable inputs from overflowing the container */
@@ -105,7 +105,7 @@ textarea {
   border-color: var(--foreground-half-color);
   border-style: dashed;
   border-width: 1px;
-  border-radius: 10px;
+  border-radius: 0 !important;
   padding: 4px;
 
   /*
